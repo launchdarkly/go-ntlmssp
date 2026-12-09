@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived. Use [github.com/Azure/go-ntlmssp](https://github.com/Azure/go-ntlmssp) instead: it includes the changes this fork made, and LaunchDarkly's own code now uses it.
+
 # go-ntlmssp
 Golang package that provides NTLM/Negotiate authentication over HTTP
 
